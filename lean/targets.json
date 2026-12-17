@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-002802-A8A6-HigherDimensionalSelfAvoidingWalkMeanDistanceUpperBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b4b30f57241aaa4744dd84bd6a8717f87a0c30f511974f4de83eab1ee58b8264",
+      "source": {
+        "revision": "fa2c0db689e88e04ae8f392262b5e22d333ff7b6",
+        "path": "README.md",
+        "sha256": "bbbf5d48217935acfbaf17e373bea7d5a74b26ee06e8abbb293af0b02be68e8c",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 254, item 5, second paragraph, final clause on the expected-distance bound in dimension three and higher.",
+        "prior_credit": "Erdős recorded the proposed upper bound in 1961 and wrote that he did not know its origin. Hara and Slade proved a linear asymptotic for the mean-square displacement in dimensions five and higher. Cauchy–Schwarz gives the required bound there. The original range also includes dimensions three and four.\n\n埃尔德什于 1961 年记载了这一上界，并说明他不知道问题的起源。原隆与斯莱德证明了五维及以上的均方位移随步数渐近线性增长。柯西–施瓦茨不等式给出这些维数的期望距离上界。原问题还包含三维与四维。"
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed integer dimension $d\\ge 3$, is the mean Euclidean endpoint distance of a uniformly chosen $n$-step self-avoiding walk bounded above on the square-root scale?\n\n$$D_d(n)=O_d(\\sqrt n)\\qquad(n\\to\\infty).$$\n\nEquivalently, for each such $d$, do there exist a real constant $C>0$ and an integer $N\\ge 1$, both allowed to depend on $d$, such that $D_d(n)<C\\sqrt n$ for every integer $n\\ge N$?",
+          "title": "Square-root upper bound for the mean endpoint distance of self-avoiding walks in dimension three and higher",
+          "value": "The dimension is quantified before the bound and the threshold, giving the square-root upper bound exactly the dimension dependence of the original question."
+        },
+        "zh": {
+          "statement": "对每个固定的整数维数 $d\\ge 3$，均匀抽取一条 $n$ 步自避行走。其终点到原点的欧氏距离的期望是否有步数平方根量级的上界？\n\n$$D_d(n)=O_d(\\sqrt n)\\qquad(n\\to\\infty).$$\n\n等价地，对每个这样的 $d$，是否存在实常数 $C>0$ 和整数 $N\\ge 1$，二者均可依赖于 $d$，使得每个整数 $n\\ge N$ 都满足 $D_d(n)<C\\sqrt n$？",
+          "title": "三维及以上自避行走的期望终点距离是否有平方根上界？",
+          "value": "先量化维数，再选取上界常数和步数阈值，精确保留原问题中上界对维数的依赖。"
+        }
+      }
+    }
+  }
 }
